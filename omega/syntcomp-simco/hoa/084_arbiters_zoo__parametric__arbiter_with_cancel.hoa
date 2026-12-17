@@ -1,0 +1,24 @@
+HOA: v1
+name: "arbiters_zoo/parametric/arbiter_with_cancel.tlsf"
+States: 3
+Start: 0
+AP: 3 "i0" "i1" "o0"
+acc-name: generalized-Buchi 2
+Acceptance: 2 Inf(0)&Inf(1)
+properties: trans-labels explicit-labels trans-acc deterministic
+--BODY--
+State: 0
+[0&!2 | !1&!2] 0 {0 1}
+[!0&1&!2] 1 {0}
+[!0&1&2] 2 {0 1}
+State: 1
+[0&!2] 0 {0 1}
+[!0&!2] 1 {0}
+[!0&!1&2] 2 {1}
+[!0&1&2] 2 {0 1}
+State: 2
+[0&!2 | !1&!2] 0 {0 1}
+[!0&1&!2] 1 {0}
+[!0&!1&2] 2 {1}
+[!0&1&2] 2 {0 1}
+--END--

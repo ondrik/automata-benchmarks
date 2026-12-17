@@ -1,0 +1,21 @@
+HOA: v1
+name: "ltl2dba/non_parametric_from_acacia/ltl2dba15.tlsf"
+States: 3
+Start: 0
+AP: 3 "o0" "i0" "i1"
+acc-name: generalized-Buchi 2
+Acceptance: 2 Inf(0)&Inf(1)
+properties: trans-labels explicit-labels trans-acc stutter-invariant
+--BODY--
+State: 0
+[t] 0
+[0] 1
+[!0&1&!2] 2
+State: 1
+[!0&1&!2] 1
+[0&1&!2] 1 {0}
+[!0&!1 | !0&2] 1 {1}
+[0&!1 | 0&2] 1 {0 1}
+State: 2
+[!0&1&!2] 2 {0 1}
+--END--

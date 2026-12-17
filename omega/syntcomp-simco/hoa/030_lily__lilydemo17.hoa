@@ -1,0 +1,32 @@
+HOA: v1
+name: "lily/lilydemo17.tlsf"
+States: 5
+Start: 0
+AP: 5 "o0" "o1" "o2" "i0" "i1"
+acc-name: generalized-Buchi 3
+Acceptance: 3 Inf(0)&Inf(1)&Inf(2)
+properties: trans-labels explicit-labels trans-acc stutter-invariant
+--BODY--
+State: 0
+[!0&!1 | !0&!2 | !1&!2] 0
+[0&!1&!2] 1
+[0&!1&!2&!4] 2
+[!0&1&!2&!3] 3
+[!0&!1&2&!3&!4] 4
+State: 1
+[!0&!1&!2] 1
+[0&!1&!2] 1 {0}
+[!0&1&!2] 1 {1}
+[!0&!1&2] 1 {2}
+State: 2
+[!0&!2&!4] 2 {1}
+[0&!1&!2&!4] 2 {0 1}
+[!0&!1&2&!4] 2 {1 2}
+State: 3
+[!1&!2&!3] 3 {0}
+[!0&1&!2&!3] 3 {0 1}
+[!0&!1&2&!3] 3 {0 2}
+State: 4
+[!0&!2&!3&!4 | !1&!2&!3&!4] 4 {0 1}
+[!0&!1&2&!3&!4] 4 {0 1 2}
+--END--
